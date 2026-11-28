@@ -2,6 +2,8 @@
 
 > **Challenge 6: Urban Air Quality Assistant** — Helping Indian families and communities navigate severe winter smog with live hyperlocal AQI data, deterministic health/CO₂ impact math, and personalized household guidance.
 
+> 🚀 **Live Demo:** [https://urban-air-quality-assistant-beige-chi.vercel.app/](https://urban-air-quality-assistant-beige-chi.vercel.app/)
+
 ---
 
 ## Problem Statement & Overview
